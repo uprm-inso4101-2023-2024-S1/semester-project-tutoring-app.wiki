@@ -7,3 +7,13 @@ When the user enters the search page they are greeted to a search bar at the top
 When the user taps on a specific course, the page will expand to display the tutors of said course in a rectangle. The app displays the tutors name on the top left corner of the rectangle, along with a rating on the bottom right corner. 
 
 If the user does not wish to use the search bar to look for courses they can scroll down to see all of the courses available. The course codes are ordered alphabeticaly(CIIC,ICOM,INGE).
+
+
+![sspp](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/364586f6-e869-48ce-b3b7-373abc510461)
+![sspp2](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/cdc8f193-e11c-40e7-be9b-640c7ef3a73d)
+![sspp3](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/240d263b-86d9-4b63-a402-6aef7ae933d6)
+![sspp4](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/d91309d3-867f-4767-9c7b-207ebef542b1)
+![sspp5](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/d965ebc4-dc15-4c5f-8fc2-a0449deb7eb9)
+![sspp6](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/5db6efbe-70c3-4dae-97cf-a80e2f2a82c9)
+![sspp7](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/8b21fcbb-4e77-4de2-9e5f-019aa4f33c8a)
+
