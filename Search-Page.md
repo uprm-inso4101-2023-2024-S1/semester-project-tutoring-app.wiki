@@ -8,6 +8,8 @@ When the user taps on a specific course, the page will expand to display the tut
 
 If the user does not wish to use the search bar to look for courses they can scroll down to see all of the courses available. The course codes are ordered alphabeticaly(CIIC,ICOM,INGE).
 
+For details and analysis of the search page you can go to the following google doc for up-to-date information: [Google Doc](https://docs.google.com/document/d/1SxuZ8hGu_4_gYHo_67qJU8hRGkUmRUupD__aRwtDVJg/edit?usp=sharing)
+
 
 ![sspp](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/364586f6-e869-48ce-b3b7-373abc510461)
 
