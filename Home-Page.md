@@ -12,4 +12,4 @@ In order to facilitate the lives of students from all around, NAME HERE was crea
 For this sprint, Sub-Team #3, with Manager Gabriel Viera, focused on developing a prototype for the homepage. Here, the group agreed to highlight having an easy-to-use interface with visual and follow-through buttons to facilitate searches for favorable tutors. This would be specifically customized to the users preferences, active classes, main subject of interest, schedule availability, and price range. In the following part, details and further descriptions will be discussed formally for the specific homepage prototype features that were developed on this sprint alongside of ways these features can further progress in the near future.
 
 ## Features/Designs 
-###Recommend Tutor Documentation
+### Recommend Tutor Documentation
