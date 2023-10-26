@@ -58,3 +58,8 @@ September 25, 2023 - [Jose R Rivera Rodriguez](mailto:jose.rivera471@upr.edu)
 Make a dropdown menu that allows you to choose whether you want to see your active courses or previous ones.
 #### Description:
 Allows the change from active courses to past courses. And change between them whenever.
+
+### Horizontal Scroll Component
+September 25, 2023 - [YABDIEL A OCASIO](mailto:yabdiel.ocasio@upr.edu)
+#### Summary:
+Create a horizontal scroll.This allows you to scroll through the Active Courses and Recommended Tutors. This horizontal scroll will have a limit on the number of items.
