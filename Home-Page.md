@@ -31,3 +31,10 @@ September 25, 2023 - [ANGEL Y FELICIANO-PORTALATIN](mailto:angel.feliciano21@upr
 Create a component that receives information about previous courses and generates a clickable card with 3 of your previously taken courses. Each card acts as a shortcut to each course page.
 #### Description: 
 Included below is the general format the component will take. Three course cards surrounded by a container and each taking up a third of its space. Each miniature card contains the course name, background image and the instructor that teaches it. Pressing the corresponding card will redirect the user to the respective course. Ideally, the parameter “props” will have a property (container) that holds previously accessed courses and their information, and this code can be altered to instead iterate through the courses and distribute the info in a more organized and automated manner.
+
+### Tutoring Detail Page
+September 25, 2023 - [JUSTIN O BALBUENA-SOTO](mailto:justin.balbuena@upr.edu)
+#### Summary:
+This page would be for when you have an upcoming session with a tutor, allowing you to see everything in more detail. This will show: Reservation Details, Entry and exit time, Meet link, and a Cancellation option.
+#### Description:
+Upcoming session creates a structures that organizes the session card which stores the title of the course, Session time details that lets the user know the start time of the session and the end time, an google meet button that redirects the user to the google meet assigned by the tutor, and a cancellation button to cancel the session for any reason that the user cant assist. Once the data base and back end is created, this will be queries.
