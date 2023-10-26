@@ -78,3 +78,10 @@ This involves finding how to improve testing in the Front-End side by utilizing 
 #### Description:
 It was found that there's many frameworks that help create unit tests for the front end. The major one is Jest, which are low level APIs that interact with querying and with the DOM. These calls mimics how a user interacts with the application, like clicking and typing and submitting.
 With this we can write test that focuses on the behavior of the application in the user’s perspective.
+
+### Testing
+September 25, 2023 - [CAROLINA MORALES-SANCHEZ](mailto:carolina.morales4@upr.edu) [Nestor S Frontera Rocher](mailto:nestor.frontera@upr.edu)
+#### Summary:
+This involves the testing of the new features and components by hand in the services page.
+#### Description:
+This step involved reading over the code to find potential errors/bugs that could be damaging the app currently or would in the future. As well as running and testing the components on the application to make sure it works.
