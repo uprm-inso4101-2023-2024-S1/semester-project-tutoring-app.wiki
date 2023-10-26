@@ -1,15 +1,15 @@
 # Home Page - Team 3 - Sprint 1 
 
 
-### Abstract
+## Abstract
 For this sprint, Sub-team #3 was responsible for creating a homepage area for the Tutoring application. In this particular section of the app, we focused on building a user-friendly experience tailored to students' preferences, classes, and their primary focus in order to help them achieve their desired goals. We implemented interactive features and algorithms to match students with the most compatible tutors as possible.
 
-### Introduction
+## Introduction
 As current struggling students from UPRM, some classes can be quite challenging, especially when time management, professors, and other classes can interfere with one’s learning experience. Some universities can try and help students by giving tutoring services, yet the way they advertise this system is not always the best. Only a few students notice the emails out of the many daily ones, and most students say these services go unnoticed by them. Not only is sometimes finding out about these centers are tedious, but availability, compatibility, and reliability also plays a big role in a successful tutoring session.
 
 In order to facilitate the lives of students from all around, NAME HERE was created. Our mobile app, NAME HERE, will help create a community of learners and teachers who want to share their knowledge and skill. Students will be able to create an account and see all types of tutors for all types of subjects they require extra help on. Students will be able to choose from a variety of tutors based on their ratings, reviews, availability, and price on any topics they need. This will also allow one to chat with tutors, send them files, and schedule sessions all in the comfort of the app without having to share personal information. 
 
 For this sprint, Sub-Team #3, with Manager Gabriel Viera, focused on developing a prototype for the homepage. Here, the group agreed to highlight having an easy-to-use interface with visual and follow-through buttons to facilitate searches for favorable tutors. This would be specifically customized to the users preferences, active classes, main subject of interest, schedule availability, and price range. In the following part, details and further descriptions will be discussed formally for the specific homepage prototype features that were developed on this sprint alongside of ways these features can further progress in the near future.
 
-### Features/Designs 
-####Recommend Tutor Documentation
+## Features/Designs 
+###Recommend Tutor Documentation
