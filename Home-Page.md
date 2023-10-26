@@ -27,8 +27,7 @@ In the future, as soon as mock data in our database is complete, we can also rec
 
 ### Previous Courses Component
 September 25, 2023 - [ANGEL Y FELICIANO-PORTALATIN](mailto:angel.feliciano21@upr.edu)
-
 #### Summary:
 Create a component that receives information about previous courses and generates a clickable card with 3 of your previously taken courses. Each card acts as a shortcut to each course page.
-
-#### Description: Included below is the general format the component will take. Three course cards surrounded by a container and each taking up a third of its space. Each miniature card contains the course name, background image and the instructor that teaches it. Pressing the corresponding card will redirect the user to the respective course. Ideally, the parameter “props” will have a property (container) that holds previously accessed courses and their information, and this code can be altered to instead iterate through the courses and distribute the info in a more organized and automated manner.
+#### Description: 
+Included below is the general format the component will take. Three course cards surrounded by a container and each taking up a third of its space. Each miniature card contains the course name, background image and the instructor that teaches it. Pressing the corresponding card will redirect the user to the respective course. Ideally, the parameter “props” will have a property (container) that holds previously accessed courses and their information, and this code can be altered to instead iterate through the courses and distribute the info in a more organized and automated manner.
