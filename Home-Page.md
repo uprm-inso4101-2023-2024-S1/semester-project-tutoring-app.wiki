@@ -70,3 +70,11 @@ September 25, 2023 - [Dario M Nazario Garcia](mailto:dario.nazario@upr.edu)
 Create a component that receives information about active courses and generates a clickable card. When you click on this card, it will take you to the "Tutoring Detail Page."
 #### Description:
 Displays the Active courses as a clickable image of the course. This is by the component creating the Course Card and making an on-press call.
+
+### Researching Front-End Unit Test:
+September 25, 2023 - [Nestor S Frontera Rocher](mailto:nestor.frontera@upr.edu)
+#### Summary:
+This involves finding how to improve testing in the Front-End side by utilizing Unit tests to test each component better.
+#### Description:
+It was found that there's many frameworks that help create unit tests for the front end. The major one is Jest, which are low level APIs that interact with querying and with the DOM. These calls mimics how a user interacts with the application, like clicking and typing and submitting.
+With this we can write test that focuses on the behavior of the application in the user’s perspective.
