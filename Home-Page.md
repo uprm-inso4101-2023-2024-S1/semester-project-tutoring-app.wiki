@@ -44,3 +44,10 @@ September 25, 2023 -
 [YABDIEL A OCASIO](mailto:yabdiel.ocasio@upr.edu) [Jose R Rivera Rodriguez](mailto:jose.rivera471@upr.edu) [YAMIL G MORALES-ALVAREZ](mailto:yamil.morales7@upr.edu)
 #### Summary:
 This would be the final part of the UI. It involves placing all of the components that have been previously created together to form a cohesive experience for the user.
+
+### Recommended Tutors Component
+September 25, 2023 - [WILLIAM X RIVERA-MORET](mailto:william.rivera60@upr.edu)
+#### Summary:
+Create a component that can receive properties of the Recommended Tutor and generate a card with simplified information about them.
+#### Description:
+The recommended card receives a tutor object which it uses to populate certain components of the card, like: name, what class they teach, what courses they are offering, rating and profile picture. It also formats it and returns the tutor card.
