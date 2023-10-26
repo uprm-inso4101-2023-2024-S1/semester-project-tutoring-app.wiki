@@ -51,3 +51,10 @@ September 25, 2023 - [WILLIAM X RIVERA-MORET](mailto:william.rivera60@upr.edu)
 Create a component that can receive properties of the Recommended Tutor and generate a card with simplified information about them.
 #### Description:
 The recommended card receives a tutor object which it uses to populate certain components of the card, like: name, what class they teach, what courses they are offering, rating and profile picture. It also formats it and returns the tutor card.
+
+### Dropdown Menu To Change Between Active Courses and Previous Courses
+September 25, 2023 - [Jose R Rivera Rodriguez](mailto:jose.rivera471@upr.edu)
+#### Summary:
+Make a dropdown menu that allows you to choose whether you want to see your active courses or previous ones.
+#### Description:
+Allows the change from active courses to past courses. And change between them whenever.
