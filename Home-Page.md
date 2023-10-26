@@ -38,3 +38,9 @@ September 25, 2023 - [JUSTIN O BALBUENA-SOTO](mailto:justin.balbuena@upr.edu)
 This page would be for when you have an upcoming session with a tutor, allowing you to see everything in more detail. This will show: Reservation Details, Entry and exit time, Meet link, and a Cancellation option.
 #### Description:
 Upcoming session creates a structures that organizes the session card which stores the title of the course, Session time details that lets the user know the start time of the session and the end time, an google meet button that redirects the user to the google meet assigned by the tutor, and a cancellation button to cancel the session for any reason that the user cant assist. Once the data base and back end is created, this will be queries.
+
+### Combine components to build the home page.
+September 25, 2023 -
+[YABDIEL A OCASIO](mailto:yabdiel.ocasio@upr.edu) [Jose R Rivera Rodriguez](mailto:jose.rivera471@upr.edu) [YAMIL G MORALES-ALVAREZ](mailto:yamil.morales7@upr.edu)
+#### Summary:
+This would be the final part of the UI. It involves placing all of the components that have been previously created together to form a cohesive experience for the user.
