@@ -13,3 +13,14 @@ For this sprint, Sub-Team #3, with Manager Gabriel Viera, focused on developing 
 
 ## Features/Designs 
 ### Recommend Tutor Documentation
+September 25, 2023 - [YAMIL G MORALES-ALVAREZ](mailto:yamil.morales7@upr.edu)
+#### Summary:
+Implementation of an algorithm that will recommend tutors to student users
+#### Description:
+The algorithm will recommend tutors based on the tutor’s rating and if a tutor is teaching a course that the student is currently taking. The algorithm will look through the database of tutors and find those that teach a course that the student wants to take or is taking. After fetching these tutors, they will be sorted based on their rating (tutor with the highest rating will take priority in being shown first). Algorithm should also take into account whether a tutor is too busy (is already teaching many students). If a tutor is already teaching many students, other tutors with less students should take priority in being shown, as this will help create an equitable experience for tutors. This can be done by giving them a hidden penalty that might make them appear secondary in the recommended tutors scrolling component. This algorithm will output at most 10 tutors that will be shown to the student user. Rating of tutors will still be shown to users, so that they can make an informed decision about who to choose. 
+
+
+As soon as an API is integrated to the project that can communicate with the database, we’ll be able to fetch data from it to get information relevant to the algorithm. We’ll first acquire the activeCourses attribute of a user. Then, we’ll get all the tutors that teach the student’s active courses. From those tutors we’ll sort them by highest rating to lowest rating. We will then focus on the top ten tutors. From these top ten, we’ll sort them in such a way that if a tutor already has too many students, they’ll be dropped in shown priority.
+
+
+In the future, as soon as mock data in our database is complete, we can also recommend tutors based on if the user is available within a tutor’s schedule. Implementation of schedule class and how to compare them to see if segments of time fit within another’s schedule would also be required. 
