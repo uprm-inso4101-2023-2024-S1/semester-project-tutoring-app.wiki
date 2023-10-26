@@ -63,3 +63,10 @@ Allows the change from active courses to past courses. And change between them w
 September 25, 2023 - [YABDIEL A OCASIO](mailto:yabdiel.ocasio@upr.edu)
 #### Summary:
 Create a horizontal scroll.This allows you to scroll through the Active Courses and Recommended Tutors. This horizontal scroll will have a limit on the number of items.
+
+### Active Courses Component
+September 25, 2023 - [Dario M Nazario Garcia](mailto:dario.nazario@upr.edu)
+#### Summary:
+Create a component that receives information about active courses and generates a clickable card. When you click on this card, it will take you to the "Tutoring Detail Page."
+#### Description:
+Displays the Active courses as a clickable image of the course. This is by the component creating the Course Card and making an on-press call.
