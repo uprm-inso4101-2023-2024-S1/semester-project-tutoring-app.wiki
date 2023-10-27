@@ -59,14 +59,15 @@ _For details and analysis of the search page you can go to the following google 
  
 The course component is a box that displays the title of the Course and all the Tutors found inside that course. For the creation of a course component there are two main fields (also known as props): CourseName, Tutors. (Case sensitive information)
 
-### Import example (Could vary depending on the where you are importing):
+### Import example:
+(Could vary depending on the where you are importing)
 
 ![image](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/94016523/bffa4348-5197-4682-9d78-66fd702c9f5a)
 
 
 
  
-### Fields (How to use them):
+### Fields:
 
 •	CourseName- Input requires a string (This should be the name of the Course)
 
