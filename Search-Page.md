@@ -54,3 +54,37 @@ _For details and analysis of the search page you can go to the following google 
 
 ![sspp7](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/112037421/8b21fcbb-4e77-4de2-9e5f-019aa4f33c8a)
 
+
+## Course component 
+ 
+The course component is a box that displays the title of the Course and all the Tutors found inside that course. For the creation of a course component there are two main fields (also known as props): CourseName, Tutors. (Case sensitive information)
+
+### Import example (Could vary depending on the where you are importing):
+
+![image](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/94016523/bffa4348-5197-4682-9d78-66fd702c9f5a)
+
+
+
+ 
+### Fields (How to use them):
+
+•	CourseName- Input requires a string (This should be the name of the Course)
+
+•	Tutors-Input requires a list of tutors associated with the course. The fields inside this list should be:  name, id, rating (Case sensitive information) 
+
+
+_Example:_
+![image](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/94016523/8c33b552-8e9b-4bce-9e7b-9941a9c2ced3)
+
+
+
+
+
+
+
+
+
+
+
+
+
