@@ -1,4 +1,4 @@
-# Home Page - Team 3 - Sprint 1 
+# Home Page 
 
 
 ## Abstract
