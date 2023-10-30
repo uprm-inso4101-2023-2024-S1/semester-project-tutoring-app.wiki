@@ -99,7 +99,7 @@ The Department component is the outer layer of its brethren: the Course componen
 
 ### Fields
 
-A department takes a set of properties as input, including the department's name (‘departmentName’), an array of course data (‘courseData’), and an optional department message (‘departmentMessage’). It then iterates through the courseData array, rendering a "Course" component for each course within the department.
+A department takes a set of properties as input, including a string as the department's name (‘departmentName’), an array of course data (‘courseData’), and an optional string for the department message (‘departmentMessage’). It then iterates through the courseData array, rendering a "Course" component for each course within the department.
 
 
 
