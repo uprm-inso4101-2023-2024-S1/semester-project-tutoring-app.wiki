@@ -1,6 +1,6 @@
 # Codebase Directory Structure
 
-The codebase directory used in the Tutoring App project implements an ‘Atomic’ design pattern, the industry-standard structure for React projects, to promote organization and modularity. The code is divided into five distinct levels that range from the simplest, core components to the larger components that implement those that precede them as building blocks. The five leves of an ‘Atomic’ design are:
+The codebase directory used in the Tutoring App project implements an ‘Atomic’ design pattern, the industry-standard structure for React projects, to promote organization and modularity. The code is divided into five distinct levels that range from the simplest, core components to larger components that implement those that precede them as building blocks. The five leves of an ‘Atomic’ design are:
 
 ## Atoms
 
@@ -16,7 +16,7 @@ Combining molecules, Organism form larger sections of an interface, such as side
 
 ## Templates
 
-These combine organisms to produce a full, cohesive page for users. 
+These combine organisms to produce a full, cohesive ecosystem for users. 
 
 ## Pages
 
