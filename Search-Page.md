@@ -88,7 +88,13 @@ The results are then updated in 'searchResults’. The primary output of the sea
 
 ![image](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/115811318/deaa8b1f-6e87-43bf-862e-92e91ead0e88)
 
+## Department component 
 
+The Department component is the outer layer of its brethren: the Course component and the Tutor component. The Department component is displayed in the Services page as a ‘Card’, from the React Native Paper library, that holds all courses that belong to it, all of which are folders that hold the tutors that belong to those. 
+
+### Fields
+
+A department takes a set of properties as input, including the department's name (‘departmentName’), an array of course data (‘courseData’), and an optional department message (‘departmentMessage’). It then iterates through the courseData array, rendering a "Course" component for each course within the department.
 
 
 
