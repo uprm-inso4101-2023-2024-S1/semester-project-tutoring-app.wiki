@@ -14,4 +14,4 @@ Once the Submit button is pressed, there are a couple of failsafe features in pl
 
 ![sign up error](https://github.com/uprm-inso4101-2023-2024-S1/semester-project-tutoring-app/assets/115811318/02bff60d-56b5-4424-ad11-4d3283725a36)
 
-If everything is accepted, the application proceeds to the home page. Below all the Sign Up panel, there is a button that leads you directly to the Sign In panel, in case the user already has an account. 
+If everything is accepted, the application proceeds to the home page. Below the Sign Up panel, there is a button that leads you directly to the Sign In panel, in case the user already has an account. 
