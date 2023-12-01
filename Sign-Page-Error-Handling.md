@@ -1,0 +1,10 @@
+The Sign In and Sign Up pages include various error handling paths for the cases foreseen by the developers of Team 2. 
+
+## Sign In Page
+
+There are two main types of errors associated with the Sign In page, as the page has only two user inputs: email and password. The function set in place for Email errors is named ‘getEmailErrors’, and its main function is to check if the email field contains no input or if the email is not already in the database. The function set in place for Password errors is named ‘getPasswordErrors’, and it works similarly to the Email errors function. The only difference is that the Password needs to match the password associated with the given email, assuming this email has been checked and exists in the database. 
+ 
+## Sign Up Page
+
+The Sign Up page checks for errors in 4 values: first name, last name, password, and email. Though it is somewhat related to the Sign In page, the errors for password and email are not the same, as the Sign Up page is merely tasked to check that the values given for these follow a predetermined format. The first name error handling function is named ‘getNameErrors’, and it checks that a value was given for the first name, as well as making sure its length is not above 50 characters and that no special characters were used. The function that handles the errors for the last names is called ‘getLastNameErrors’, and it is functionally identical to the ‘getNameErrors’ function. The function that handles errors related to emails, ‘getEmailErrors’, also includes a length check, making sure the email is under 101 and above 0 characters. It also checks that the email follows the pattern of a set of characters followed by an ‘@’ symbol, then another set of characters that end in a ‘.’, followed by a final set of characters. Finally, the password errors function, ‘getPasswordErrors’, checks for the presence of an input, the length of that input being above 8 characters, the need presence of an uppercase letter, a number, and a special character, and that both password input fields match. 
+
